@@ -1,0 +1,221 @@
+
+.add-object-page {
+    min-height: 100vh;
+    background: #f7f5fc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.add-object-card {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+/* HEADER ALIGNMENT */
+
+.add-object-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.add-object-card h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    color: #7041b8;
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.add-object-icon {
+    font-size: 48px;
+    font-weight: normal;
+    line-height: 1;
+}
+
+.add-object-card p {
+    color: #777;
+    font-size: 17px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* FORM */
+
+.add-object-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.add-object-card label {
+    color: #30234a;
+    font-weight: bold;
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+.add-object-card input,
+.add-object-card select,
+.add-object-card textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    box-sizing: border-box;
+    background: #fff;
+    color: #333;
+}
+
+.add-object-card input:focus,
+.add-object-card select:focus,
+.add-object-card textarea:focus {
+    border-color: #7041b8;
+    box-shadow: 0 0 0 2px rgba(112, 65, 184, 0.1);
+}
+
+.add-object-card textarea {
+    resize: vertical;
+}
+
+/* BUTTONS */
+
+.save-object-btn,
+.cancel-object-btn {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.save-object-btn {
+    background: linear-gradient(90deg, #7041b8, #9860dc);
+    color: white;
+}
+
+.save-object-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.cancel-object-btn {
+    background: #eee9f5;
+    color: #7041b8;
+}
+
+.cancel-object-btn:hover {
+    background: #e2d7f2;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .add-object-card {
+        padding: 25px 18px;
+    }
+
+    .add-object-card h1 {
+        font-size: 28px;
+    }
+
+    .add-object-icon {
+        font-size: 36px;
+    }
+
+    .add-object-card p {
+        font-size: 14px;
+    }
+}
+
+/* GPS LOCATION SECTION */
+.gps-section {
+    margin: 20px 0;
+    padding: 16px;
+    background: #f7f2ff;
+    border: 1px solid #e4d5ff;
+    border-radius: 12px;
+}
+
+.gps-section label {
+    display: block;
+    font-weight: 600;
+    color: #54258a;
+    margin-bottom: 8px;
+}
+
+.gps-description {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.gps-button {
+    width: 100%;
+    padding: 12px;
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gps-button:hover {
+    background: #5b21b6;
+}
+
+.gps-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.gps-success {
+    margin-top: 15px;
+    padding: 12px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 8px;
+    color: #065f46;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.gps-success p {
+    margin: 6px 0;
+}
+
+.gps-error {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.gps-remove-button {
+    margin-top: 8px;
+    padding: 7px 12px;
+    background: #fee2e2;
+    color: #b91c1c;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
